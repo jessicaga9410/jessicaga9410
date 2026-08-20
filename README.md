@@ -53,37 +53,33 @@ This GitHub documents what I'm learning, what I'm building, and the progress I'm
 
 ---
 
-## 🧪 Hands-On IT Labs
 
-### ☁️ Microsoft Azure & Entra ID
+### ☁️ Microsoft Azure Entra ID
 
-* 🔹 [Creating Users in Microsoft Entra ID]()
-* 🔹 [Managing Groups and Group Membership]()
-* 🔹 [Role Assignments]()
-* 🔹 [Identity Lifecycle]()
-* 🔹 [Audit & Sign-In Logs]()
-* 🔹 [Authentication]()
-* 🔹 [Creating Azure Resource Groups]()
-* 🔹 [Deploying a Windows Virtual Machine]()
+* 🔹 Creating Users in Entra ID
+* 🔹 Cloud Provisioning - P2 Licensing
+* 🔹 Role Assignments
+* 🔹 Group Assignments
+* 🔹 Identity Lifecycle
+* 🔹 Audit Logs
+* 🔹 Sign-In Logs
+* 🔹 Authentication
 
-### 🌐 Networking & Troubleshooting
+### 🌐 Deployment, Networking & Troubleshooting
 
-* 🔹 [Remote Desktop (RDP)]()
-* 🔹 [Troubleshooting Network Connectivity]()
-* 🔹 [Network Configuration & Testing]()
-* 🔹 [IP Addressing & Connectivity Checks]()
+* 🔹 Creating Resource Group, Deploying Virtual Machine, and RDP
+* 🔹 Creating and Managing Local Users
+* 🔹 Troubleshooting Network Connectivity
+* 🔹 Managing Windows Updates
+* 🔹 Software Installation
+* 🔹 Print Queue
+* 🔹 Credential Manager and Cache
+* 🔹 PowerShell
 
-### 🖥️ Windows & Technical Support
+### 🎫 Ticketing System
 
-* 🔹 [Creating and Managing Local Users]()
-* 🔹 [Managing Windows Updates]()
-* 🔹 [Software Installation]()
-* 🔹 [Print Queue Troubleshooting]()
-* 🔹 [Credential Manager & Cache]()
+* 🔹 SpiceWorks Ticketing System
 
-### 🎫 Ticketing Systems
-
-* 🔹 [Spiceworks Ticketing System]()
 
 ---
 
@@ -138,17 +134,6 @@ I'm currently documenting hands-on projects so I can demonstrate not only what I
 
 ---
 
-## 📫 Let's Connect
-
-<p align="center">
-
-<a href="YOUR-LINKEDIN-LINK">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-</a>
-
-</p>
-
----
 
 <p align="center">
 🌸 Thanks for stopping by my GitHub! 🌸
